@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revedroid</title>
+  <meta name="description" content="Revedroid is a free Android app for Cloudreve v4 servers, including the ones behind Cloudflare.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#a7d4e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#40456a" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Revedroid">
+  <meta property="og:description" content="A free Android app for Cloudreve v4, even behind Cloudflare.">
+  <meta property="og:image" content="/images/icon-512.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/icon-512.png">
+  <script src="/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&family=Unbounded:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="sky">
+    <nav class="bar wrap" aria-label="Site">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" width="36" height="36" alt="">
+        <span>Revedroid</span>
+      </a>
+      <div class="bar-actions">
+        <a class="bar-link" href="https://github.com/Lilithbtw/Revedroid">Source code</a>
+        <button class="theme-toggle" type="button" aria-label="Use the dark theme">
+          <span class="swatch" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <h1>Cloudreve on your phone, even behind Cloudflare.</h1>
+        <p class="lede">Revedroid is a free Android app for Cloudreve v4 servers. Browse your folders, upload from any app, make share links and empty the trash. When Cloudflare asks for a check, the app shows it to you once and keeps the pass.</p>
+        <div class="actions">
+          <a class="button button-primary" href="/star">Star and visit on GitHub</a>
+          <a class="button button-quiet" href="https://github.com/Lilithbtw/Revedroid/releases/latest">Download the APK</a>
+        </div>
+        <p class="fine">The first time, GitHub asks you to approve the star. The site stars Revedroid, throws the access token away and opens the repository. <a href="https://github.com/Lilithbtw/Revedroid">Visit without starring</a></p>
+      </div>
+
+      <figure class="hero-phone">
+        <div class="phone">
+          <img class="for-light" src="/images/grid.webp" width="540" height="1200" alt="A folder of photos in Revedroid's grid layout, in the light theme">
+          <img class="for-dark" src="/images/grid-dark.webp" width="540" height="1200" alt="A folder of photos in Revedroid's grid layout, in the dark theme">
+        </div>
+      </figure>
+    </div>
+    <div class="horizon" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="planet" aria-labelledby="why">
+      <div class="wrap planet-inner">
+        <div class="planet-intro">
+          <h2 id="why">Made for servers that Cloudflare guards</h2>
+          <p>Plenty of Cloudreve servers sit behind Cloudflare, and Cloudflare blocks anything that doesn't act like a browser. Revedroid checks your server before signing you in and handles what it finds.</p>
+        </div>
+        <dl class="cases">
+          <div class="case">
+            <dt>The server answers</dt>
+            <dd>You connect straight away.</dd>
+          </div>
+          <div class="case">
+            <dt>Cloudflare wants a check</dt>
+            <dd>The check opens inside the app. Pass it once and Revedroid keeps the clearance, so you aren't solving it every time you open the app.</dd>
+          </div>
+          <div class="case">
+            <dt>Cloudflare blocks the request</dt>
+            <dd>The app tells you so, because retrying won't help.</dd>
+          </div>
+        </dl>
+        <p class="planet-note">If the clearance runs out while you're using the app, the check comes back and the screen you were on reloads afterwards.</p>
+      </div>
+    </section>
+
+    <section class="features wrap" aria-labelledby="features">
+      <h2 id="features">What you can do with it</h2>
+
+      <article class="group">
+        <div class="group-text">
+          <h3>Browse your files</h3>
+          <ul>
+            <li>See folders as a list or a grid, with thumbnails, breadcrumbs, search and sorting.</li>
+            <li>Long-press to select several items, then move, download or delete them in one go.</li>
+            <li>Open photos, videos, songs and PDFs in the app, with pinch-to-zoom for photos and PDFs.</li>
+            <li>Restore items from the trash, or empty it.</li>
+          </ul>
+        </div>
+        <div class="shots" role="group" aria-label="Screenshots of browsing files" tabindex="0">
+          <figure><img src="/images/files.webp" width="540" height="1200" loading="lazy" alt="The My files list with six folders and four files"><figcaption>My files</figcaption></figure>
+          <figure><img src="/images/selection.webp" width="540" height="1200" loading="lazy" alt="Three photos selected, with Move, Download and Delete at the bottom"><figcaption>Three photos selected</figcaption></figure>
+          <figure><img src="/images/move.webp" width="540" height="1200" loading="lazy" alt="Choosing the folder to move the selected items to"><figcaption>Moving them to another folder</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="group">
+        <div class="group-text">
+          <h3>Upload from any app</h3>
+          <ul>
+            <li>Share files to Revedroid from any app and choose the folder. It remembers the last one you used.</li>
+            <li>Uploads carry on in the background, with progress and a Cancel button in the notification.</li>
+            <li>Shared text is saved as a .txt file.</li>
+          </ul>
+        </div>
+        <div class="shots" role="group" aria-label="Screenshots of uploading" tabindex="0">
+          <figure><img src="/images/share-sheet.webp" width="540" height="1200" loading="lazy" alt="Revedroid in the Android share sheet"><figcaption>The Android share sheet</figcaption></figure>
+          <figure><img src="/images/save-to.webp" width="540" height="1200" loading="lazy" alt="Choosing the folder for two shared files"><figcaption>Choosing a folder</figcaption></figure>
+          <figure><img src="/images/upload-notification.webp" width="540" height="1200" loading="lazy" alt="The upload progress notification with a Cancel button"><figcaption>Upload progress</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="group">
+        <div class="group-text">
+          <h3>Make share links</h3>
+          <ul>
+            <li>Links can last an hour, a day, a week, a month or forever, with an optional password.</li>
+            <li>Select several items and share them under one link.</li>
+            <li>The Shares tab lists every link with its expiry date, views and downloads left.</li>
+          </ul>
+        </div>
+        <div class="shots" role="group" aria-label="Screenshots of share links" tabindex="0">
+          <figure><img src="/images/share-link.webp" width="540" height="1200" loading="lazy" alt="Choosing how long a new link lasts and whether it needs a password"><figcaption>A new share link</figcaption></figure>
+          <figure><img src="/images/shares.webp" width="540" height="1200" loading="lazy" alt="The Shares tab with expiry dates"><figcaption>The Shares tab</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="group">
+        <div class="group-text">
+          <h3>Keep it private</h3>
+          <ul>
+            <li>Lock the app with a 4 to 8 digit passcode, and unlock it with your fingerprint or face.</li>
+            <li>Hide the app's content from screenshots and the recent apps screen.</li>
+            <li>Sign in to several accounts, on one server or many. Captchas and two-factor codes work.</li>
+            <li>Your sign-in tokens are encrypted with a key kept in the Android Keystore.</li>
+          </ul>
+        </div>
+        <div class="shots" role="group" aria-label="Screenshots of settings and the app lock" tabindex="0">
+          <figure><img src="/images/settings.webp" width="540" height="1200" loading="lazy" alt="Settings with two accounts and the app lock"><figcaption>Settings with two accounts</figcaption></figure>
+          <figure><img src="/images/lock.webp" width="540" height="1200" loading="lazy" alt="The passcode screen"><figcaption>The passcode screen</figcaption></figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="later wrap" aria-labelledby="later">
+      <h2 id="later">Not there yet</h2>
+      <ul>
+        <li>Uploading straight to S3, OneDrive and other third-party storage when relay mode is off.</li>
+        <li>Signing in with a passkey, SSO or OAuth, and registering a new account.</li>
+        <li>Copying files, previews for text and office documents, WebDAV and offline downloads.</li>
+      </ul>
+    </section>
+
+    <section class="install" aria-labelledby="install">
+      <div class="wrap">
+        <h2 id="install">Install it</h2>
+        <p class="install-intro">Revedroid runs on Android 10 and later, and doesn't need Google Play services. Each version comes in two builds, signed with the same key, so you can switch between them and stay signed in.</p>
+        <div class="builds">
+          <div class="build">
+            <h3>GitHub build</h3>
+            <p>Checks for new releases and updates itself in a tap.</p>
+            <a href="https://github.com/Lilithbtw/Revedroid/releases/latest">Download from GitHub releases</a>
+          </div>
+          <div class="build">
+            <h3>F-Droid build</h3>
+            <p>No updater and no permission to install apps. Update it through F-Droid or by hand.</p>
+            <a href="https://github.com/Lilithbtw/Revedroid/releases">Find the -fdroid release</a>
+          </div>
+        </div>
+
+        <div class="star">
+          <p>If Revedroid is useful to you, a star on GitHub helps other people find it.</p>
+          <a class="button button-primary" href="/star">Star and visit on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>Revedroid is free software under the <a href="https://github.com/Lilithbtw/Revedroid/blob/main/LICENSE">GNU AGPL v3.0 or later</a>.</p>
+      <p class="credit">
+        <span class="chips" aria-hidden="true"><span class="chip chip-kings"></span><span class="chip chip-violet"></span></span>
+        <span>Colours from combination 75 in Sanzo Wada's <cite>A Dictionary of Color Combinations</cite>: Pale King's Blue and Violet Blue.</span>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
