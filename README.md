@@ -6,11 +6,15 @@ The website for [Revedroid](https://github.com/Lilithbtw/Revedroid), the Android
 
 ```
 public/                 Everything that gets served
-  index.html            The page
+  index.html            The page, including its metadata and app schema
+  404.html              Not-found page (served by Pages with a real 404 status)
+  robots.txt            Crawler rules; /star is disallowed and also sends noindex
+  sitemap.xml           The one canonical URL; update lastmod after content changes
+  favicon.ico           32 px fallback favicon
   styles.css            Styles, including both themes
   theme.js              Theme toggle; loaded in <head> so there's no flash
   _headers              Security headers and image caching for Cloudflare Pages
-  images/               App screenshots (WebP) and the 512 px icon
+  images/               Screenshots (540 px and responsive 270 px WebP), icons, social card
 functions/star/
   index.js              GET /star: sends the visitor to GitHub to approve the star
   callback.js           GET /star/callback: stars the repo, revokes the token, opens the repo

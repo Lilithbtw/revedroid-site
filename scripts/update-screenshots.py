@@ -18,5 +18,9 @@ target.mkdir(parents=True, exist_ok=True)
 
 for png in sorted(source.glob("*.png")):
     out = target / f"{png.stem}.webp"
-    Image.open(png).convert("RGB").save(out, "WEBP", quality=84, method=6)
-    print(f"{png.name} -> {out.relative_to(target.parent.parent)} ({out.stat().st_size // 1024} KB)")
+    image = Image.open(png).convert("RGB")
+    image.save(out, "WEBP", quality=84, method=6)
+    image.resize((270, 600), Image.Resampling.LANCZOS).save(
+        target / f"{png.stem}-270.webp", "WEBP", quality=84, method=6
+    )
+    print(f"{png.name} -> {out.relative_to(target.parent.parent)} and its 270 px variant")

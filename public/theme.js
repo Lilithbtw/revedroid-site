@@ -21,14 +21,22 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     var button = document.querySelector(".theme-toggle");
+    var heroSource = document.querySelector(".hero-picture source");
+
+    function update() {
+      if (button) label(button);
+      // Respect a saved/manual choice as well as the system colour scheme.
+      if (heroSource) heroSource.media = current() === "dark" ? "(prefers-color-scheme: dark)" : "not all";
+    }
+
+    update();
+    media.addEventListener("change", update);
     if (!button) return;
-    label(button);
-    media.addEventListener("change", function () { label(button); });
     button.addEventListener("click", function () {
       var next = current() === "dark" ? "light" : "dark";
       root.dataset.theme = next;
       try { localStorage.setItem("theme", next); } catch (e) {}
-      label(button);
+      update();
     });
   });
 })();

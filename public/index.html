@@ -3,21 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Revedroid</title>
-  <meta name="description" content="Revedroid is a free Android app for Cloudreve v4 servers, including the ones behind Cloudflare.">
+  <title>Revedroid — Android app for Cloudreve v4</title>
+  <meta name="description" content="Revedroid is a free, open-source Android app for Cloudreve v4. Browse, upload and share files, even on servers protected by Cloudflare checks.">
+  <link rel="canonical" href="https://revedroid.pages.dev/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#a7d4e4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#40456a" media="(prefers-color-scheme: dark)">
-  <meta property="og:title" content="Revedroid">
-  <meta property="og:description" content="A free Android app for Cloudreve v4, even behind Cloudflare.">
-  <meta property="og:image" content="/images/icon-512.png">
+  <meta property="og:title" content="Revedroid — Android app for Cloudreve v4">
+  <meta property="og:description" content="Revedroid is a free, open-source Android app for Cloudreve v4. Browse, upload and share files, even on servers protected by Cloudflare checks.">
+  <meta property="og:url" content="https://revedroid.pages.dev/">
+  <meta property="og:image" content="https://revedroid.pages.dev/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Revedroid — Cloudreve on your phone, even behind Cloudflare">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Revedroid">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Revedroid — Android app for Cloudreve v4">
+  <meta name="twitter:description" content="Revedroid is a free, open-source Android app for Cloudreve v4. Browse, upload and share files, even on servers protected by Cloudflare checks.">
+  <meta name="twitter:image" content="https://revedroid.pages.dev/images/og-card.png">
+  <meta name="twitter:image:alt" content="Revedroid — Cloudreve on your phone, even behind Cloudflare">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/icon-512.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Revedroid",
+    "url": "https://revedroid.pages.dev/",
+    "description": "Revedroid is a free, open-source Android app for Cloudreve v4. Browse, upload and share files, even on servers protected by Cloudflare checks.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Android 10 and later",
+    "downloadUrl": "https://github.com/Lilithbtw/Revedroid/releases/latest",
+    "installUrl": "https://github.com/Lilithbtw/Revedroid/releases/latest",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "author": {
+      "@type": "Person",
+      "name": "Lilithbtw",
+      "url": "https://github.com/Lilithbtw"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "sameAs": "https://github.com/Lilithbtw/Revedroid"
+  }
+  </script>
   <script src="/theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&family=Unbounded:wght@400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -50,8 +89,10 @@
 
       <figure class="hero-phone">
         <div class="phone">
-          <img class="for-light" src="/images/grid.webp" width="540" height="1200" alt="A folder of photos in Revedroid's grid layout, in the light theme">
-          <img class="for-dark" src="/images/grid-dark.webp" width="540" height="1200" alt="A folder of photos in Revedroid's grid layout, in the dark theme">
+          <picture class="hero-picture">
+            <source media="(prefers-color-scheme: dark)" srcset="/images/grid-dark-270.webp 270w, /images/grid-dark.webp 540w" sizes="(max-width: 52rem) min(15rem, 64vw), clamp(14rem, 24vw, 19rem)">
+            <img src="/images/grid.webp" srcset="/images/grid-270.webp 270w, /images/grid.webp 540w" sizes="(max-width: 52rem) min(15rem, 64vw), clamp(14rem, 24vw, 19rem)" width="540" height="1200" loading="eager" fetchpriority="high" alt="A folder of photos in Revedroid's grid layout">
+          </picture>
         </div>
       </figure>
     </div>
@@ -117,9 +158,9 @@
           </ul>
         </div>
         <div class="shots" role="group" aria-label="Screenshots of browsing files" tabindex="0">
-          <figure><img src="/images/files.webp" width="540" height="1200" loading="lazy" alt="The My files list with six folders and four files"><figcaption>My files</figcaption></figure>
-          <figure><img src="/images/selection.webp" width="540" height="1200" loading="lazy" alt="Three photos selected, with Move, Download and Delete at the bottom"><figcaption>Three photos selected</figcaption></figure>
-          <figure><img src="/images/move.webp" width="540" height="1200" loading="lazy" alt="Choosing the folder to move the selected items to"><figcaption>Moving them to another folder</figcaption></figure>
+          <figure><img src="/images/files.webp" srcset="/images/files-270.webp 270w, /images/files.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="The My files list with six folders and four files"><figcaption>My files</figcaption></figure>
+          <figure><img src="/images/selection.webp" srcset="/images/selection-270.webp 270w, /images/selection.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Three photos selected, with Move, Download and Delete at the bottom"><figcaption>Three photos selected</figcaption></figure>
+          <figure><img src="/images/move.webp" srcset="/images/move-270.webp 270w, /images/move.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Choosing the folder to move the selected items to"><figcaption>Moving them to another folder</figcaption></figure>
         </div>
       </article>
 
@@ -133,9 +174,9 @@
           </ul>
         </div>
         <div class="shots" role="group" aria-label="Screenshots of uploading" tabindex="0">
-          <figure><img src="/images/share-sheet.webp" width="540" height="1200" loading="lazy" alt="Revedroid in the Android share sheet"><figcaption>The Android share sheet</figcaption></figure>
-          <figure><img src="/images/save-to.webp" width="540" height="1200" loading="lazy" alt="Choosing the folder for two shared files"><figcaption>Choosing a folder</figcaption></figure>
-          <figure><img src="/images/upload-notification.webp" width="540" height="1200" loading="lazy" alt="The upload progress notification with a Cancel button"><figcaption>Upload progress</figcaption></figure>
+          <figure><img src="/images/share-sheet.webp" srcset="/images/share-sheet-270.webp 270w, /images/share-sheet.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Revedroid in the Android share sheet"><figcaption>The Android share sheet</figcaption></figure>
+          <figure><img src="/images/save-to.webp" srcset="/images/save-to-270.webp 270w, /images/save-to.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Choosing the folder for two shared files"><figcaption>Choosing a folder</figcaption></figure>
+          <figure><img src="/images/upload-notification.webp" srcset="/images/upload-notification-270.webp 270w, /images/upload-notification.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="The upload progress notification with a Cancel button"><figcaption>Upload progress</figcaption></figure>
         </div>
       </article>
 
@@ -149,8 +190,8 @@
           </ul>
         </div>
         <div class="shots" role="group" aria-label="Screenshots of share links" tabindex="0">
-          <figure><img src="/images/share-link.webp" width="540" height="1200" loading="lazy" alt="Choosing how long a new link lasts and whether it needs a password"><figcaption>A new share link</figcaption></figure>
-          <figure><img src="/images/shares.webp" width="540" height="1200" loading="lazy" alt="The Shares tab with expiry dates"><figcaption>The Shares tab</figcaption></figure>
+          <figure><img src="/images/share-link.webp" srcset="/images/share-link-270.webp 270w, /images/share-link.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Choosing how long a new link lasts and whether it needs a password"><figcaption>A new share link</figcaption></figure>
+          <figure><img src="/images/shares.webp" srcset="/images/shares-270.webp 270w, /images/shares.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="The Shares tab with expiry dates"><figcaption>The Shares tab</figcaption></figure>
         </div>
       </article>
 
@@ -165,8 +206,8 @@
           </ul>
         </div>
         <div class="shots" role="group" aria-label="Screenshots of settings and the app lock" tabindex="0">
-          <figure><img src="/images/settings.webp" width="540" height="1200" loading="lazy" alt="Settings with two accounts and the app lock"><figcaption>Settings with two accounts</figcaption></figure>
-          <figure><img src="/images/lock.webp" width="540" height="1200" loading="lazy" alt="The passcode screen"><figcaption>The passcode screen</figcaption></figure>
+          <figure><img src="/images/settings.webp" srcset="/images/settings-270.webp 270w, /images/settings.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="Settings with two accounts and the app lock"><figcaption>Settings with two accounts</figcaption></figure>
+          <figure><img src="/images/lock.webp" srcset="/images/lock-270.webp 270w, /images/lock.webp 540w" sizes="(max-width: 52rem) min(13rem, 62vw), 13rem" width="540" height="1200" loading="lazy" alt="The passcode screen"><figcaption>The passcode screen</figcaption></figure>
         </div>
       </article>
     </section>

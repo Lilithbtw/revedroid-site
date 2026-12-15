@@ -192,8 +192,14 @@ a:hover { text-decoration-thickness: 2px; }
   animation: rise 1.1s cubic-bezier(0.2, 0.7, 0.1, 1) 0.15s both;
 }
 .phone img { border-radius: 2.1rem; aspect-ratio: 540 / 1200; }
-.for-light { display: var(--show-light); }
-.for-dark { display: var(--show-dark); }
+
+/* Error page: the same sky, with a quiet route back to the app. */
+.not-found-sky { min-height: 100svh; display: flex; flex-direction: column; }
+.not-found { padding-block: clamp(4rem, 10vw, 9rem); }
+.not-found-code { margin-bottom: 1rem; font-size: 1rem; font-weight: 600; }
+.not-found h1 { max-width: 14ch; font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.08; color: var(--sky-heading); }
+.not-found > p:not(.not-found-code) { max-width: 36rem; margin-top: 1.5rem; }
+.not-found-sky .horizon { position: absolute; }
 
 @keyframes rise {
   from { translate: 0 22%; }

@@ -1,0 +1,7 @@
+# All crawlers, including AI crawlers, may read the public site.
+# Keep redirect endpoints out of search results; their responses also carry noindex.
+User-agent: *
+Allow: /
+Disallow: /star
+
+Sitemap: https://revedroid.pages.dev/sitemap.xml
