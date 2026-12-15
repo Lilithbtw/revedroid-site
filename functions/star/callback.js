@@ -67,3 +67,6 @@ export async function onRequestGet(context) {
 
   return done();
 }
+
+// Keep crawler probes on the same non-indexable redirect path.
+export { onRequestGet as onRequestHead };

@@ -15,3 +15,6 @@ export async function onRequestGet({ request, env }) {
 
   return redirect(authorize.toString(), stateCookie(state, 600));
 }
+
+// HEAD requests must not fall through to the static 404 page.
+export { onRequestGet as onRequestHead };
