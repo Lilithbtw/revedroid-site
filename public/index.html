@@ -76,10 +76,30 @@
           </div>
           <div class="case">
             <dt>Cloudflare blocks the request</dt>
-            <dd>The app tells you so, because retrying won't help.</dd>
+            <dd>The app gives you a key that you can <a href="#bypass">allow with a Cloudflare rule</a>.</dd>
           </div>
         </dl>
         <p class="planet-note">If the clearance runs out while you're using the app, the check comes back and the screen you were on reloads afterwards.</p>
+      </div>
+    </section>
+
+    <section class="bypass wrap" id="bypass" aria-labelledby="bypass-title">
+      <h2 id="bypass-title">When Cloudflare still says no</h2>
+      <div class="bypass-body">
+        <p>Some Cloudflare setups won't let an app through, even after the check. When that happens, Revedroid makes a random key for your server, 12 to 24 digits and symbols long, and shows it as a header you can copy:</p>
+        <pre><code>X-Bypass-Revedroid: 4@7|-9$%2*_81</code></pre>
+        <p>From then on the app sends that header to your server, with the User-Agent <code>Revedroid/&lt;version&gt;</code>. It only sends them over HTTPS, and never to any other address.</p>
+        <h3>Allow it in Cloudflare</h3>
+        <ol>
+          <li>In the app, tap Copy rule.</li>
+          <li>In Cloudflare, open Security, then Security rules, and create a custom rule. In older dashboards it's under Security, then WAF, then Custom rules.</li>
+          <li>Paste the expression into the expression editor. It looks like this, with your key in it:
+            <pre><code>(http.user_agent contains "Revedroid" and any(http.request.headers["x-bypass-revedroid"][*] eq "4@7|-9$%2*_81"))</code></pre>
+          </li>
+          <li>Set the action to Skip, and skip the remaining custom rules plus anything else that challenges the app, such as managed rules or Super Bot Fight Mode.</li>
+          <li>Deploy the rule, then tap Retry in the app.</li>
+        </ol>
+        <p class="bypass-note">Anyone who has the key can skip those checks, so keep it private. Every server gets its own key. A rule can't skip the free plan's Bot Fight Mode, so turn that off if it's what blocks the app.</p>
       </div>
     </section>
 

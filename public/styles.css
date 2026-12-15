@@ -234,6 +234,34 @@ a:hover { text-decoration-thickness: 2px; }
 .case dd { margin: 0; }
 .planet-note { grid-column: 2; max-width: var(--measure); font-size: 1rem; }
 
+/* When Cloudflare still blocks the app */
+.bypass {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem clamp(2rem, 5vw, 5rem);
+  padding-top: clamp(4rem, 9vw, 7rem);
+}
+.bypass-body { max-width: 40rem; }
+.bypass-body > * + * { margin-top: 1rem; }
+.bypass-body h3 { margin-top: 2rem; }
+.bypass ol { padding-left: 1.4rem; }
+.bypass li + li { margin-top: 0.75rem; }
+.bypass li::marker { font-family: var(--display); font-weight: 500; color: var(--ink-soft); }
+.bypass li pre { margin-top: 0.6rem; }
+.bypass-note { font-size: 1rem; color: var(--ink-soft); }
+code { font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", Menlo, monospace; font-size: 0.92em; }
+pre {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--ink) 8%, var(--page));
+  box-shadow: inset 0 0 0 1px var(--rule);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.planet a { color: inherit; }
+
 /* Features with their screenshots */
 .features { padding-block: clamp(4rem, 9vw, 7rem); }
 .features > h2 { max-width: 20ch; }
@@ -313,7 +341,7 @@ a:hover { text-decoration-thickness: 2px; }
   .hero-copy { padding-bottom: 0; }
   .hero { gap: 2.5rem; }
   .phone { width: min(15rem, 64vw); }
-  .planet-inner, .group, .later { grid-template-columns: minmax(0, 1fr); }
+  .planet-inner, .group, .later, .bypass { grid-template-columns: minmax(0, 1fr); }
   .planet-inner { padding-top: 4rem; }
   .planet-note { grid-column: auto; }
   .builds { grid-template-columns: minmax(0, 1fr); }
